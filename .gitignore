@@ -1,0 +1,17 @@
+# Секреты и настройки
+.env
+config.local.php
+setup_admin.php
+
+# Загрузки (тяжёлые файлы, не нужны в репо)
+uploads/*
+!uploads/.gitkeep
+
+# Системное
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
